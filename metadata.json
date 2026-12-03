@@ -1,0 +1,6 @@
+{
+  "name": "YT+",
+  "description": "Privacy-first YouTube client powered by NewPipeExtractor with sleek dark mode, offline video downloads, background playback, and offline subscription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

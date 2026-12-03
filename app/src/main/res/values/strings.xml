@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">YT+</string>
+    <string name="nav_feed">Explore</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_subscriptions">Subs</string>
+    <string name="nav_downloads">Offline</string>
+    <string name="playback_channel_name">Background Playback</string>
+    <string name="playback_channel_description">Controls for background audio and video playback</string>
+    <string name="download_channel_name">Offline Downloads</string>
+    <string name="download_channel_description">Progress notifications for offline video downloads</string>
+</resources>
