@@ -1,4 +1,4 @@
-# YT+ or YT-plus
+# YT+
 
 A fast, privacy-first YouTube client for Android built with Jetpack Compose, Media3, and NewPipeExtractor. YT+ pairs a sleek dark interface with background playback, Picture-in-Picture, offline video and audio downloads, and local library management—without requiring a Google account.
 
